@@ -27,7 +27,6 @@ I'm in my final year of the **Bachelor's in Software Engineering** at E.T.S.I. I
 | **Acusticos** | Collaborative web application developed as part of final-year university coursework. | `Java` `Spring Boot` |
 | **Proyecto-Bancosol** | Collaborative backend web application built for Bancosol. | `Java` `Spring Boot` `MariaDB` |
 | **running-app** | Full-stack personal running analytics app with Strava OAuth integration. | `Python` `FastAPI` `PostgreSQL` `Supabase` `Streamlit` |
-| **Bike-Demand Predictor & IoT Labs** | Academic AI and distributed systems work: `MLPRegressor` bike-demand predictor, MPI ring algorithms, and an MQTT thermostat controller. | `Python` `scikit-learn` `C` `MPI` `Mosquitto MQTT` |
 | **Web & Hackathon Prototypes** | University-themed Monopoly game, a recipe learning app, and a hospital data visualization prototype built during II Malackathon. | `React` `Node.js` `PHP` `MySQL` `Oracle Cloud` |
 
 ---
@@ -46,7 +45,7 @@ I'm in my final year of the **Bachelor's in Software Engineering** at E.T.S.I. I
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
 * **Databases:** PostgreSQL, MySQL, MariaDB, Dataverse
-* **CRM & Cloud:** Microsoft Dynamics 365, Power Platform, Power Automate, Oracle Cloud
+* **CRM & Cloud:** Microsoft Dynamics 365, Power Platform, Power Automate
 * **Workflow & DevOps:** Git/GitHub, Linux/WSL, Docker/MQTT tooling, VS Code, IntelliJ IDEA, ClickUp
 * **Data & ML:** pandas, scikit-learn, JSP, Express, Sequelize
 
